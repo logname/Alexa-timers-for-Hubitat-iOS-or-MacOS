@@ -8,7 +8,7 @@ This is an **unofficial modification** of [Echo Speaks](https://github.com/tones
 
 - Adds timer attributes to Echo Speaks devices in Hubitat
 - Shows timers on dashboards and makes them available to Rule Machine and Maker API
-- Copies running Alexa timers to iPhone timers, skipping ones already copied
+- Copies running Alexa timers to iOS or MacOS timers, skipping ones already copied
 
 ## Requirements
 
