@@ -84,7 +84,7 @@ Set a timer on your Echo, wait a few seconds, then run the shortcut. It copies e
 
 Copied timers are recorded in `alexa-timers.txt` in the Shortcuts folder of iCloud Drive. Delete that file to reset the list.
 
-**NOTE:** If you delete a timer on iOS or MacOS, but the timer is still running on the Alexa device, the same Alexa timers will not be recreated on your iOS or MacOS device by running shortcut again. This is becuse the timer's unique key has already been recorded in `alexa-timers.txt` in the Shortcuts folder of iCloud Drive. This prevents duplicates of existing running Alexa timers when the Shortcut app is run again to add additional timers to iOS or MacOS after they have been created on the Alexa device.
+**NOTE:** If you delete a timer on iOS or MacOS, but the timer is still running on the Alexa device, the same Alexa timers will not be recreated on your iOS or MacOS device by running the Shortcut again. This is becuse the timer's unique key has already been recorded in `alexa-timers.txt` in the Shortcuts folder of iCloud Drive. This prevents duplicates of existing running Alexa timers when the Shortcut app is run again to add additional timers to iOS or MacOS after they have been created on the Alexa device.
 
 ## Limitations
 
