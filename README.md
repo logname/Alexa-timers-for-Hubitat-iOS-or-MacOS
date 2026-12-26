@@ -1,6 +1,6 @@
 # Echo Speaks Alexa Timers for Hubitat and Apple Shortcuts
 
-See your Alexa timers in Hubitat, and copy them to your iPhone with an Apple Shortcut.
+See your Alexa timers in Hubitat, and copy them to your iOS or MacOS device with an Apple Shortcut.
 
 This is an **unofficial modification** of [Echo Speaks](https://github.com/tonesto7/echo-speaks) by Anthony Santilli. It is not supported or endorsed by the original authors, Amazon, Hubitat or Apple.
 
@@ -14,7 +14,7 @@ This is an **unofficial modification** of [Echo Speaks](https://github.com/tones
 
 - A Hubitat hub with Echo Speaks already installed and working, including its server
 - Maker API (for the Shortcut)
-- iOS 17 or later for multiple iPhone timers
+- iOS 17 or later for multiple iOS or MacOS timers
 
 ## Files
 
