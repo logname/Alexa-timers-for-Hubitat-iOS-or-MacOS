@@ -72,6 +72,7 @@ The **Refresh Timers** command checks Alexa now. The **Timer countdown update in
 4. Copy the access token at the end of any one of the **Device Endpoints** after `access_token=`
 5. Where the Shortcut app is asking the Maker API access token, replace the word `TOKEN` with the alphanumeric token (including dashes) that you copied in the previous step.
 6. Press the **Add Shortcut** button.
+> **iOS 27:** If **Add Shortcut** does nothing after you enter the token, tap **Skip Setup**. The shortcut is added with the values you typed. Select **Edit** on the newly added Shortcut and check that the address and token appear in the first two Text actions.
 7. On first run of the Shortcut, select **Allow** when asked to allow network, file and notification access. 
 
 To use it away from home, enter the Maker API cloud address instead, up to and including the device ID.
@@ -80,11 +81,11 @@ To use it away from home, enter the Maker API cloud address instead, up to and i
 
 Set a timer on your Echo, wait a few seconds, then run the shortcut. It copies each running timer once.
 
-**NOTE:** On first run, the Shortcut may ask to use 1 text item in a file, and it may also ask to allow the Shortcut to append (null) to a text file. Select **Always Allow** for both questions. 
+> **Note:** On first run, the Shortcut may ask to use 1 text item in a file, and it may also ask to allow the Shortcut to append (null) to a text file. Select **Always Allow** for both questions. 
 
 Copied timers are recorded in `alexa-timers.txt` in the Shortcuts folder of iCloud Drive. Delete that file to reset the list.
 
-**NOTE:** If you delete a timer on iOS or MacOS, but the timer is still running on the Alexa device, the same Alexa timers will not be recreated on your iOS or MacOS device by running the Shortcut again. This is becuse the timer's unique key has already been recorded in `alexa-timers.txt` in the Shortcuts folder of iCloud Drive. This prevents duplicates of existing running Alexa timers when the Shortcut app is run again to add additional timers to iOS or MacOS after they have been created on the Alexa device.
+> **NOTE:** If you delete a timer on iOS or MacOS, but timers are still running on the Alexa device, the same Alexa timers will not be recreated on your iOS or MacOS device by running the Shortcut again. This is becuse the timer's unique key has already been recorded in `alexa-timers.txt` in the Shortcuts folder of iCloud Drive. This prevents duplicates of existing running Alexa timers when the Shortcut app is run again to add additional timers to iOS or MacOS after they have been created on the Alexa device.
 
 ## Limitations
 
